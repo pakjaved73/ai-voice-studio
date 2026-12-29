@@ -1,6 +1,0 @@
-streamlit>=1.41
-numpy
-scipy
-soundfile
-noisereduce
-pydub
